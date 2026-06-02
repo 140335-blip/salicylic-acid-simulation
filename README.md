@@ -1,5 +1,4 @@
 # salicylic-acid-simulation
-A simulation
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
